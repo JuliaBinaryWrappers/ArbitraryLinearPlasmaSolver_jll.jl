@@ -1,0 +1,144 @@
+[[ArbitraryLinearPlasmaSolver]]
+arch = "aarch64"
+git-tree-sha1 = "0c718c8929c2444a46b9e1c41e81a5a4fbc3db77"
+os = "macos"
+
+    [[ArbitraryLinearPlasmaSolver.download]]
+    sha256 = "8f23d413f969dad7519e59dad526e90fb3f51a2c4f94124ec7f836a76e8e08a1"
+    url = "https://github.com/JuliaBinaryWrappers/ArbitraryLinearPlasmaSolver_jll.jl/releases/download/ArbitraryLinearPlasmaSolver-v1.1.2+0/ArbitraryLinearPlasmaSolver.v1.1.2.aarch64-apple-darwin.tar.gz"
+[[ArbitraryLinearPlasmaSolver]]
+arch = "aarch64"
+git-tree-sha1 = "98e9d9e9f94e18ae1c8257fd70d9f378ee46082a"
+libc = "glibc"
+os = "linux"
+
+    [[ArbitraryLinearPlasmaSolver.download]]
+    sha256 = "68465d04e2b83b770c3fddfe4aa950a7ad9c6727c67d4ab6547a12abeaf31184"
+    url = "https://github.com/JuliaBinaryWrappers/ArbitraryLinearPlasmaSolver_jll.jl/releases/download/ArbitraryLinearPlasmaSolver-v1.1.2+0/ArbitraryLinearPlasmaSolver.v1.1.2.aarch64-linux-gnu.tar.gz"
+[[ArbitraryLinearPlasmaSolver]]
+arch = "aarch64"
+git-tree-sha1 = "94bad0d1612f9983d38f82a4f8ed9973288f35ca"
+libc = "musl"
+os = "linux"
+
+    [[ArbitraryLinearPlasmaSolver.download]]
+    sha256 = "36e40d0596a54a292aff35ed15fd36141da2e86183c4afdf10a37c4cc6b36444"
+    url = "https://github.com/JuliaBinaryWrappers/ArbitraryLinearPlasmaSolver_jll.jl/releases/download/ArbitraryLinearPlasmaSolver-v1.1.2+0/ArbitraryLinearPlasmaSolver.v1.1.2.aarch64-linux-musl.tar.gz"
+[[ArbitraryLinearPlasmaSolver]]
+arch = "aarch64"
+git-tree-sha1 = "492f7cfb56f7c87bcd72fe8dd75ad4606c75ce6c"
+os = "freebsd"
+
+    [[ArbitraryLinearPlasmaSolver.download]]
+    sha256 = "c2d838ee6d7d2ed32d2a776aaa003bdda0f74fc50edf68a708da56d1ee75aa0e"
+    url = "https://github.com/JuliaBinaryWrappers/ArbitraryLinearPlasmaSolver_jll.jl/releases/download/ArbitraryLinearPlasmaSolver-v1.1.2+0/ArbitraryLinearPlasmaSolver.v1.1.2.aarch64-unknown-freebsd.tar.gz"
+[[ArbitraryLinearPlasmaSolver]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "126c25cd6472b831cf3e6d961fb8bbcb014d3116"
+libc = "glibc"
+os = "linux"
+
+    [[ArbitraryLinearPlasmaSolver.download]]
+    sha256 = "7916d50828d460540f2a5127440b4b6f6ea425ed827bb060d565f303ae3189a0"
+    url = "https://github.com/JuliaBinaryWrappers/ArbitraryLinearPlasmaSolver_jll.jl/releases/download/ArbitraryLinearPlasmaSolver-v1.1.2+0/ArbitraryLinearPlasmaSolver.v1.1.2.armv6l-linux-gnueabihf.tar.gz"
+[[ArbitraryLinearPlasmaSolver]]
+arch = "armv6l"
+call_abi = "eabihf"
+git-tree-sha1 = "ff3d4de0bd6eb354ebe07c2e747699284e8dc1b6"
+libc = "musl"
+os = "linux"
+
+    [[ArbitraryLinearPlasmaSolver.download]]
+    sha256 = "2403836d477e1c5612396bb5824606d4864e8f4bb58a27ade5128cb07aaec8d6"
+    url = "https://github.com/JuliaBinaryWrappers/ArbitraryLinearPlasmaSolver_jll.jl/releases/download/ArbitraryLinearPlasmaSolver-v1.1.2+0/ArbitraryLinearPlasmaSolver.v1.1.2.armv6l-linux-musleabihf.tar.gz"
+[[ArbitraryLinearPlasmaSolver]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "c0deb680a5b42ed2f157c2ac68f60533b67df637"
+libc = "glibc"
+os = "linux"
+
+    [[ArbitraryLinearPlasmaSolver.download]]
+    sha256 = "da0ee7b2087a75d92c823db404083bafb19b7e3747504d6f8a18395e27ca43d0"
+    url = "https://github.com/JuliaBinaryWrappers/ArbitraryLinearPlasmaSolver_jll.jl/releases/download/ArbitraryLinearPlasmaSolver-v1.1.2+0/ArbitraryLinearPlasmaSolver.v1.1.2.armv7l-linux-gnueabihf.tar.gz"
+[[ArbitraryLinearPlasmaSolver]]
+arch = "armv7l"
+call_abi = "eabihf"
+git-tree-sha1 = "726f20cb70aeaed38ebf5400a08963a7b19d9f6f"
+libc = "musl"
+os = "linux"
+
+    [[ArbitraryLinearPlasmaSolver.download]]
+    sha256 = "b5350fb52afe7c5d596511b492478e42c61b6056ebb8123569c86682934ad29f"
+    url = "https://github.com/JuliaBinaryWrappers/ArbitraryLinearPlasmaSolver_jll.jl/releases/download/ArbitraryLinearPlasmaSolver-v1.1.2+0/ArbitraryLinearPlasmaSolver.v1.1.2.armv7l-linux-musleabihf.tar.gz"
+[[ArbitraryLinearPlasmaSolver]]
+arch = "i686"
+git-tree-sha1 = "ae5fa0d4694b9360bc90d786fdd355f5f1dd2458"
+libc = "glibc"
+os = "linux"
+
+    [[ArbitraryLinearPlasmaSolver.download]]
+    sha256 = "a838449c00aafd53cd9d0b429526cc1f78cd66b30ebc350d2777f15018797c55"
+    url = "https://github.com/JuliaBinaryWrappers/ArbitraryLinearPlasmaSolver_jll.jl/releases/download/ArbitraryLinearPlasmaSolver-v1.1.2+0/ArbitraryLinearPlasmaSolver.v1.1.2.i686-linux-gnu.tar.gz"
+[[ArbitraryLinearPlasmaSolver]]
+arch = "i686"
+git-tree-sha1 = "100e32c10836c1fb5151bfb7ec3943835ccc4099"
+libc = "musl"
+os = "linux"
+
+    [[ArbitraryLinearPlasmaSolver.download]]
+    sha256 = "2228859f61a8edbb4639b7dceb2f96eb81ad3529749cd919b291da86377e0425"
+    url = "https://github.com/JuliaBinaryWrappers/ArbitraryLinearPlasmaSolver_jll.jl/releases/download/ArbitraryLinearPlasmaSolver-v1.1.2+0/ArbitraryLinearPlasmaSolver.v1.1.2.i686-linux-musl.tar.gz"
+[[ArbitraryLinearPlasmaSolver]]
+arch = "powerpc64le"
+git-tree-sha1 = "04090ff42565f50eabd27a66c87835dbfa21b1d3"
+libc = "glibc"
+os = "linux"
+
+    [[ArbitraryLinearPlasmaSolver.download]]
+    sha256 = "8ff667a3222bd7ee432b118af0eb29014c06d3e1e194921d16d2cb2b5b5d51ec"
+    url = "https://github.com/JuliaBinaryWrappers/ArbitraryLinearPlasmaSolver_jll.jl/releases/download/ArbitraryLinearPlasmaSolver-v1.1.2+0/ArbitraryLinearPlasmaSolver.v1.1.2.powerpc64le-linux-gnu.tar.gz"
+[[ArbitraryLinearPlasmaSolver]]
+arch = "riscv64"
+git-tree-sha1 = "c67c166ee927ea537da2bc336808172e74e974d4"
+libc = "glibc"
+os = "linux"
+
+    [[ArbitraryLinearPlasmaSolver.download]]
+    sha256 = "00952284cfc765f8ab3c7e89e953667b24ca5705e66f93155fdf0996c7d16fb9"
+    url = "https://github.com/JuliaBinaryWrappers/ArbitraryLinearPlasmaSolver_jll.jl/releases/download/ArbitraryLinearPlasmaSolver-v1.1.2+0/ArbitraryLinearPlasmaSolver.v1.1.2.riscv64-linux-gnu.tar.gz"
+[[ArbitraryLinearPlasmaSolver]]
+arch = "x86_64"
+git-tree-sha1 = "bbf34ff74aaf0c1278f3b17f14f9f5067d89c0d0"
+os = "macos"
+
+    [[ArbitraryLinearPlasmaSolver.download]]
+    sha256 = "fd6690a09a2e46d878d8b94eab1d1ed7a04a9d231cfb659b53e2b6b44266be87"
+    url = "https://github.com/JuliaBinaryWrappers/ArbitraryLinearPlasmaSolver_jll.jl/releases/download/ArbitraryLinearPlasmaSolver-v1.1.2+0/ArbitraryLinearPlasmaSolver.v1.1.2.x86_64-apple-darwin.tar.gz"
+[[ArbitraryLinearPlasmaSolver]]
+arch = "x86_64"
+git-tree-sha1 = "6354b31537a0d68dcac6268b631a1db9901d8ca4"
+libc = "glibc"
+os = "linux"
+
+    [[ArbitraryLinearPlasmaSolver.download]]
+    sha256 = "ead818c67a3bbe7809b9e5b37cf61295e8ffc486a5d96c10599744f7f95358cc"
+    url = "https://github.com/JuliaBinaryWrappers/ArbitraryLinearPlasmaSolver_jll.jl/releases/download/ArbitraryLinearPlasmaSolver-v1.1.2+0/ArbitraryLinearPlasmaSolver.v1.1.2.x86_64-linux-gnu.tar.gz"
+[[ArbitraryLinearPlasmaSolver]]
+arch = "x86_64"
+git-tree-sha1 = "dde6f5b92b3233b9b90d41018b25e415cdcb49de"
+libc = "musl"
+os = "linux"
+
+    [[ArbitraryLinearPlasmaSolver.download]]
+    sha256 = "821210b1df1cfd05a14240a24e277942730eccc7504a4b9ade910688959f7318"
+    url = "https://github.com/JuliaBinaryWrappers/ArbitraryLinearPlasmaSolver_jll.jl/releases/download/ArbitraryLinearPlasmaSolver-v1.1.2+0/ArbitraryLinearPlasmaSolver.v1.1.2.x86_64-linux-musl.tar.gz"
+[[ArbitraryLinearPlasmaSolver]]
+arch = "x86_64"
+git-tree-sha1 = "e2f9e4ebd2c08fb3abeab275ac17dbb87b56b16a"
+os = "freebsd"
+
+    [[ArbitraryLinearPlasmaSolver.download]]
+    sha256 = "9e23b980afdcdf0ea92511a22f3f05a627b38c3f6c349742f42faa33fcd05534"
+    url = "https://github.com/JuliaBinaryWrappers/ArbitraryLinearPlasmaSolver_jll.jl/releases/download/ArbitraryLinearPlasmaSolver-v1.1.2+0/ArbitraryLinearPlasmaSolver.v1.1.2.x86_64-unknown-freebsd.tar.gz"
